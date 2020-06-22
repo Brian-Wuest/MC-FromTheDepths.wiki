@@ -22,7 +22,7 @@ Please note that casing is important. If you miss capitalization on any of the p
     "attackDamage": 50,
     "alwaysShowDisplayName": false,
     "timeToWaitBeforeSpawn": 200,
-    "additionalDrops": [],
+    "additionalDrops": [{}],
     "commandToRunAtSpawn": "/weather thunder",
 }
 ```
