@@ -17,7 +17,7 @@ Please note that casing is important. If you miss capitalization on any of the p
 {
     "domain": "minecraft",
     "name": "zombie",
-    "displayName": "Tuff Zombie!,
+    "displayName": "Tuff Zombie!",
     "maxHealth": 100,
     "attackDamage": 50,
     "alwaysShowDisplayName": false,
