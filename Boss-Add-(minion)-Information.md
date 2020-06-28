@@ -17,6 +17,7 @@ Please note that casing is important. If you miss capitalization on any of the p
 * **timeBetweenSpawns** (_Optional_): The total number of ticks to wait until trying to spawn the next minion. Default is 100 ticks (5 seconds).
 * **spawnBeforeBoss** (_Optional_): A true/false value determining if this minion (and all waves) will spawn before the boss does.
 * **nextWaveOfAdds** (_Optional_): a "bossAddInfo" object containing the next wave of minions to spawn once this minion is done spawning.
+* **nbt** (_Optional_): "Custom NBT data for this entity spawn. This will allow you to overwrite ANY data associated with this monster.
 
 ```
 {
@@ -33,6 +34,7 @@ Please note that casing is important. If you miss capitalization on any of the p
     "maxSpawns": 10,
     "timeBetweenSpawns": 20,
     "spawnBeforeBoss": true,
-    "nextWaveOfAdds": {}
+    "nextWaveOfAdds": {},
+    "nbt": {}
 }
 ```
