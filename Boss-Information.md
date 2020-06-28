@@ -12,6 +12,7 @@ Please note that casing is important. If you miss capitalization on any of the p
 * **timeToWaitBeforeSpawn** (_Optional_): The number of ticks (NOT SECONDS) to wait before this monster is spawned. Defaults to 20 ticks (1 second) if not provided.
 * **additionalDrops** (_Optional_): This is an object array of "dropInfo" objects. These are additional drops which can be spawned with the monster when it dies in addition to the monster's normal loot pool. Please see the Drop Information page for details.
 * **commandToRunAtSpawn** (_Optional_): This property contains the minecraft command to run at spawn. This runs the command at the same permission level available to command blocks. So if a command block cannot run a command; neither can this spawn. **Note**: There can only ever be a single command run for a spawn. Commands cannot be chained.
+* **nbt** (_Optional_): "Custom NBT data for this entity spawn. This will allow you to overwrite ANY data associated with this monster.
 
 ```
 {
@@ -24,5 +25,6 @@ Please note that casing is important. If you miss capitalization on any of the p
     "timeToWaitBeforeSpawn": 200,
     "additionalDrops": [{}],
     "commandToRunAtSpawn": "/weather thunder",
+    "nbt": {}
 }
 ```
